@@ -1,0 +1,26 @@
+# MCP checkout demo
+
+> A demo store that AI assistants can search through MCP, with a Stripe checkout that authorizes the payment first and captures it only after the supplier confirms. Stripe runs in test mode: no real money moves.
+
+The catalog is a sample of outdoor and travel products. Searching is read-only; only a person on the checkout page can pay.
+
+## Use it
+
+- MCP endpoint: https://mcp-checkout.demo.codecarvers.dev/mcp (Streamable HTTP, stateless, no authentication).
+- Tool `search_products`: `query` (string, required), `max_price` (all-in USD cap, optional), `limit` (1 to 5, default 3). It returns a numbered text list with a Buy link per product, the same data as `structuredContent`, and an MCP Apps card at `ui://search/results.html`.
+- All-in price = price + shipping + tax. Out-of-stock products are never returned.
+- Buy links open https://mcp-checkout.demo.codecarvers.dev/checkout/<product-id>. The server re-checks price and stock there, then the person pays with a Stripe test card: 4242 4242 4242 4242, any future date, any CVC.
+- After paying, https://mcp-checkout.demo.codecarvers.dev/order/<order-id> shows "Authorized, not charged yet". The person confirms or declines as the supplier; the order ends "Captured" or "Canceled, hold released".
+
+## Docs
+
+- [README](https://github.com/CodeCarversDev/mcp-checkout-demo#readme): what the demo is and how to try it.
+- [Architecture](https://github.com/CodeCarversDev/mcp-checkout-demo/blob/main/docs/architecture.md): the flow, the tool contract, the card and the order states.
+- [Connecting Claude and ChatGPT](https://github.com/CodeCarversDev/mcp-checkout-demo/blob/main/NOTES.md): tested steps for each client.
+- [server.json](https://github.com/CodeCarversDev/mcp-checkout-demo/blob/main/server.json): the MCP Registry manifest.
+
+## Optional
+
+- [Local setup](https://github.com/CodeCarversDev/mcp-checkout-demo/blob/main/docs/setup.md): run it on your machine.
+- [Deploy](https://github.com/CodeCarversDev/mcp-checkout-demo/blob/main/docs/deploy.md): run your own copy.
+- [Security policy](https://github.com/CodeCarversDev/mcp-checkout-demo/blob/main/SECURITY.md)

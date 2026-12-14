@@ -1,0 +1,4 @@
+{
+  "framework": "nestjs",
+  "buildCommand": "pnpm build"
+}

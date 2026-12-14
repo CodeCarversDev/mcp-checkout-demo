@@ -1,0 +1,84 @@
+{
+  "name": "mcp-checkout-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Product search and checkout inside Claude and ChatGPT: an MCP server with an in-chat card and text fallback, and a Stripe test-mode checkout that authorizes first and captures after the supplier confirms.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "mcp-apps",
+    "stripe",
+    "checkout",
+    "claude",
+    "chatgpt",
+    "nestjs"
+  ],
+  "homepage": "https://github.com/CodeCarversDev/mcp-checkout-demo#readme",
+  "bugs": {
+    "url": "https://github.com/CodeCarversDev/mcp-checkout-demo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CodeCarversDev/mcp-checkout-demo.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": {
+    "node": ">=24.24.0 <25"
+  },
+  "scripts": {
+    "lint": "oxlint --no-error-on-unmatched-pattern",
+    "lint:fix": "oxlint --fix --no-error-on-unmatched-pattern",
+    "format": "prettier --write --ignore-unknown .",
+    "format:check": "prettier --check --ignore-unknown .",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "dev": "pnpm build:card && tsx watch --env-file-if-exists=.env src/main.ts",
+    "start": "node --env-file-if-exists=.env dist/server/main.js",
+    "build": "pnpm build:card && pnpm build:server",
+    "build:card": "vite build",
+    "build:server": "prisma generate && tsc -p tsconfig.build.json",
+    "typecheck": "prisma generate && tsc -p tsconfig.json && tsc -p card/tsconfig.json",
+    "test": "vitest run --config vitest.config.ts",
+    "postinstall": "prisma generate",
+    "db:up": "docker compose up -d --wait postgres",
+    "db:down": "docker compose down",
+    "db:migrate": "prisma migrate dev",
+    "db:deploy": "prisma migrate deploy",
+    "db:seed": "prisma db seed"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "2.0.4",
+    "@modelcontextprotocol/node": "2.1.2",
+    "@modelcontextprotocol/server": "2.5.0",
+    "@nestjs/common": "12.6.3",
+    "@nestjs/core": "12.6.3",
+    "@nestjs/platform-express": "12.6.3",
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "pg": "8.23.1",
+    "pino": "10.4.0",
+    "reflect-metadata": "0.2.2",
+    "rxjs": "7.8.2",
+    "stripe": "23.3.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@nestjs/testing": "12.6.3",
+    "@types/express": "5.0.6",
+    "@types/node": "24.19.5",
+    "@types/pg": "8.23.1",
+    "@vitest/coverage-v8": "5.1.2",
+    "happy-dom": "21.0.4",
+    "oxlint": "1.97.0",
+    "pino-pretty": "13.2.0",
+    "prettier": "3.10.2",
+    "prisma": "7.10.1",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vite-plugin-singlefile": "2.3.4",
+    "vitest": "5.1.2"
+  }
+}

@@ -1,0 +1,156 @@
+[
+  {
+    "id": "trail-shell-jacket",
+    "title": "Waterproof trail shell jacket",
+    "description": "Hooded 2.5-layer rain shell with taped seams for wet hikes.",
+    "image_url": "https://images.unsplash.com/photo-1567955465154-078c60ff5c9e?w=600&q=80&auto=format&fit=crop",
+    "price": 109,
+    "shipping": 8,
+    "tax_rate": 0.08,
+    "stock": 2,
+    "supplier_eta": "Ships in 2-4 business days"
+  },
+  {
+    "id": "packable-rain-jacket",
+    "title": "Packable waterproof rain jacket",
+    "description": "Lightweight rain jacket that packs into its own chest pocket.",
+    "image_url": "https://images.unsplash.com/photo-1559022488-570ad0c1e43c?w=600&q=80&auto=format&fit=crop",
+    "price": 79,
+    "shipping": 6,
+    "tax_rate": 0.08,
+    "stock": 12,
+    "supplier_eta": "Ships in 1-3 business days"
+  },
+  {
+    "id": "insulated-parka",
+    "title": "Waterproof insulated parka",
+    "description": "Warm hooded winter jacket with a waterproof outer shell.",
+    "image_url": "https://images.unsplash.com/photo-1638778949217-1da1cc945b1f?w=600&q=80&auto=format&fit=crop",
+    "price": 189,
+    "shipping": 10,
+    "tax_rate": 0.08,
+    "stock": 5,
+    "supplier_eta": "Ships in 3-5 business days"
+  },
+  {
+    "id": "ultralight-wind-jacket",
+    "title": "Ultralight wind jacket",
+    "description": "Thin hooded windbreaker for cool, breezy trail days.",
+    "image_url": "https://images.unsplash.com/photo-1759164315182-efa5ea048052?w=600&q=80&auto=format&fit=crop",
+    "price": 59,
+    "shipping": 6,
+    "tax_rate": 0.08,
+    "stock": 0,
+    "supplier_eta": "Back in stock in about 3 weeks"
+  },
+  {
+    "id": "hiking-daypack",
+    "title": "Hiking daypack 25 L",
+    "description": "Light daypack with a hip belt, hydration sleeve and side pockets.",
+    "image_url": "https://images.unsplash.com/photo-1575844264771-892081089af5?w=600&q=80&auto=format&fit=crop",
+    "price": 64,
+    "shipping": 7,
+    "tax_rate": 0.08,
+    "stock": 9,
+    "supplier_eta": "Ships in 1-3 business days"
+  },
+  {
+    "id": "carry-on-backpack",
+    "title": "Travel backpack 40 L",
+    "description": "Clamshell-opening travel backpack with a padded laptop sleeve.",
+    "image_url": "https://images.unsplash.com/photo-1794843620088-129563260938?w=600&q=80&auto=format&fit=crop",
+    "price": 119,
+    "shipping": 9,
+    "tax_rate": 0.08,
+    "stock": 6,
+    "supplier_eta": "Ships in 2-4 business days"
+  },
+  {
+    "id": "insulated-bottle",
+    "title": "Insulated steel water bottle 750 ml",
+    "description": "Double-wall stainless steel bottle that keeps drinks cold for 24 hours.",
+    "image_url": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&q=80&auto=format&fit=crop",
+    "price": 29,
+    "shipping": 5,
+    "tax_rate": 0.08,
+    "stock": 30,
+    "supplier_eta": "Ships in 1-2 business days"
+  },
+  {
+    "id": "trekking-poles",
+    "title": "Aluminum trekking poles, pair",
+    "description": "Adjustable poles with cork grips and carbide tips.",
+    "image_url": "https://images.unsplash.com/photo-1776006534692-2c35e298732a?w=600&q=80&auto=format&fit=crop",
+    "price": 49,
+    "shipping": 7,
+    "tax_rate": 0.08,
+    "stock": 14,
+    "supplier_eta": "Ships in 2-4 business days"
+  },
+  {
+    "id": "headlamp",
+    "title": "Rechargeable LED headlamp",
+    "description": "350-lumen headlamp with a red night mode and USB-C charging.",
+    "image_url": "https://images.unsplash.com/photo-1613425269423-d77a82f85dbb?w=600&q=80&auto=format&fit=crop",
+    "price": 34,
+    "shipping": 5,
+    "tax_rate": 0.08,
+    "stock": 3,
+    "supplier_eta": "Ships in 1-3 business days"
+  },
+  {
+    "id": "sleeping-bag",
+    "title": "Down sleeping bag, 0 °C",
+    "description": "Mummy-shaped down bag rated to 0 °C that packs small.",
+    "image_url": "https://images.unsplash.com/photo-1594978081989-0bdab99e1c1e?w=600&q=80&auto=format&fit=crop",
+    "price": 149,
+    "shipping": 10,
+    "tax_rate": 0.08,
+    "stock": 4,
+    "supplier_eta": "Ships in 3-5 business days"
+  },
+  {
+    "id": "camping-stove",
+    "title": "Compact camping stove",
+    "description": "Folding canister stove that boils a liter of water in about four minutes.",
+    "image_url": "https://images.unsplash.com/photo-1559570636-7efae7b155e4?w=600&q=80&auto=format&fit=crop",
+    "price": 45,
+    "shipping": 6,
+    "tax_rate": 0.08,
+    "stock": 8,
+    "supplier_eta": "Ships in 2-4 business days"
+  },
+  {
+    "id": "backpacking-tent",
+    "title": "Two-person dome tent",
+    "description": "Freestanding two-door dome tent with a waterproof rainfly.",
+    "image_url": "https://images.unsplash.com/photo-1550957886-ac45931e5779?w=600&q=80&auto=format&fit=crop",
+    "price": 229,
+    "shipping": 15,
+    "tax_rate": 0.08,
+    "stock": 5,
+    "supplier_eta": "Ships in 3-5 business days"
+  },
+  {
+    "id": "hiking-boots",
+    "title": "Waterproof leather hiking boots",
+    "description": "Mid-height leather boots with a waterproof membrane and grippy rubber soles.",
+    "image_url": "https://images.unsplash.com/photo-1573543794198-73ff121c0a8f?w=600&q=80&auto=format&fit=crop",
+    "price": 139,
+    "shipping": 9,
+    "tax_rate": 0.08,
+    "stock": 7,
+    "supplier_eta": "Ships in 2-4 business days"
+  },
+  {
+    "id": "packing-cubes",
+    "title": "Packing cubes, set of 4",
+    "description": "Zippered cubes that keep clothes sorted in any bag.",
+    "image_url": "https://images.unsplash.com/photo-1574815963212-14443d0f94be?w=600&q=80&auto=format&fit=crop",
+    "price": 26,
+    "shipping": 5,
+    "tax_rate": 0.08,
+    "stock": 20,
+    "supplier_eta": "Ships in 1-2 business days"
+  }
+]

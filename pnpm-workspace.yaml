@@ -1,0 +1,7 @@
+saveExact: true
+engineStrict: true
+# Its postinstall only matters in a source checkout; it no-ops as a dependency.
+allowBuilds:
+  esbuild: true
+  prisma: true
+  '@prisma/engines': true

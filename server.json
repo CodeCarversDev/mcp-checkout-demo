@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.CodeCarversDev/mcp-checkout-demo",
+  "title": "MCP checkout demo",
+  "description": "Search a sample product catalog and check out with Stripe in test mode: authorize, then capture.",
+  "repository": {
+    "url": "https://github.com/CodeCarversDev/mcp-checkout-demo",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/CodeCarversDev/mcp-checkout-demo",
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp-checkout.demo.codecarvers.dev/mcp"
+    }
+  ]
+}

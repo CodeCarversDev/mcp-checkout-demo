@@ -1,0 +1,175 @@
+:root {
+  color-scheme: light dark;
+  /* Fallbacks for host style variables; the host overrides them through its context. */
+  --color-text-primary: light-dark(#121418, #eceef1);
+  --color-text-secondary: light-dark(#59616c, #a3abb5);
+  --color-text-inverse: light-dark(#ffffff, #121418);
+  --color-background-primary: light-dark(#ffffff, #181b1f);
+  --color-background-secondary: light-dark(#f1f3f5, #23272c);
+  --color-background-inverse: light-dark(#121418, #eceef1);
+  --color-border-primary: light-dark(#dde1e6, #2d3238);
+  --color-ring-primary: light-dark(#121418, #eceef1);
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--color-text-primary);
+  background: transparent;
+}
+
+/* The host sizes the frame to the reported height, and a rounding pixel can
+   still show a scrollbar. Hide it; scrolling still works if content overflows. */
+html {
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
+::selection {
+  background: var(--color-background-secondary);
+}
+
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 12px;
+  padding: 4px;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  margin: 8px 0;
+  color: var(--color-text-secondary);
+}
+
+.tile {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border-primary);
+  border-radius: var(--border-radius-lg);
+  background: var(--color-background-primary);
+}
+
+.tile img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  background: var(--color-background-secondary);
+}
+
+.tile-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.price {
+  margin: 6px 0 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+
+.price span {
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--color-text-secondary);
+}
+
+.stock {
+  margin: 0 0 12px;
+  font-size: 13px;
+  color: var(--color-text-secondary);
+}
+
+.stock.low {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.buy,
+.fallback {
+  margin-top: auto;
+  display: block;
+  width: 100%;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: var(--border-radius-md);
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  background: var(--color-background-inverse);
+  color: var(--color-text-inverse);
+  transition: opacity 0.15s ease-out;
+}
+
+.buy:hover,
+.fallback:hover {
+  opacity: 0.85;
+}
+
+.buy:focus-visible,
+.fallback:focus-visible {
+  outline: 2px solid var(--color-ring-primary);
+  outline-offset: 2px;
+}
+
+.buy:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+/* Narrow chat columns: one tile per row with the image beside the text. */
+@media (max-width: 460px) {
+  .results {
+    grid-template-columns: 1fr;
+  }
+  .tile {
+    flex-direction: row;
+  }
+  .tile img {
+    width: 112px;
+    aspect-ratio: auto;
+    flex: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
